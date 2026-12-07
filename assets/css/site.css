@@ -1,0 +1,49 @@
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#F7F7FF}
+img{max-width:100%;display:block}
+a:focus-visible{outline:2px solid #C03221;outline-offset:3px;border-radius:4px}
+section[id]{scroll-margin-top:72px}
+a{color:inherit}a:hover{color:#C03221}
+.pf *{box-sizing:border-box}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.mono{font-family:'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase}
+.serif{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400}
+.disp{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:-.035em;line-height:.92}
+.rise{display:inline-block;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+.up{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.float{animation:float 6s ease-in-out infinite}
+.spin{animation:spin 18s linear infinite}
+.blob{animation:blob 14s ease-in-out infinite}
+.kb{animation:kb 22s ease-in-out infinite alternate}
+.track{display:flex;gap:56px;width:max-content;animation:marq 38s linear infinite}
+.track:hover{animation-play-state:paused}
+.flow{background:repeating-linear-gradient(90deg,#F56A49 0 10px,transparent 10px 18px);background-size:36px 2px;height:2px;animation:flow .8s linear infinite}
+.pkt{animation:pkt 3.2s cubic-bezier(.6,0,.4,1) infinite}
+.step{animation:step 6s infinite}
+.st{animation:st 9s infinite;opacity:0}
+.bar{transform-origin:left}
+.js .bar{transform:scaleX(0);transition:transform 1.6s cubic-bezier(.2,.8,.2,1)}.js .in .bar{transform:scaleX(1)}
+.js .rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1),box-shadow .5s,background .4s}.js .rv.in{opacity:1;transform:none}.js .rv.in.card:hover{transform:translateY(-8px)}
+.card{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s,background .4s}
+.card:hover{transform:translateY(-8px)}
+.card:hover .arr{transform:rotate(45deg)}.arr{display:inline-block;transition:transform .4s}
+.ph{overflow:hidden}.ph img{transition:transform 1.2s cubic-bezier(.2,.8,.2,1),filter .8s;filter:grayscale(.35)}
+.card:hover .ph img{transform:scale(1.06);filter:none}
+.ln{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .5s}
+.row:hover .ln{background-size:100% 1px}.row .go{transition:transform .4s}.row:hover .go{transform:translateX(8px)}
+.cur::after{content:'_';animation:blink 1s steps(1) infinite}
+@keyframes rise{from{transform:translateY(110%)}to{transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-14px) rotate(var(--r,0deg))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes blob{0%,100%{border-radius:42% 58% 63% 37%/45% 41% 59% 55%;transform:rotate(0) scale(1)}50%{border-radius:61% 39% 38% 62%/58% 62% 38% 42%;transform:rotate(25deg) scale(1.06)}}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14) translate(-2%,1%)}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes flow{to{background-position:36px 0}}
+@keyframes pkt{0%{left:0;opacity:0}10%{opacity:1}90%{opacity:1}100%{left:calc(100% - 10px);opacity:0}}
+@keyframes step{0%,20%{background:#F56A49;color:#0E0F19}25%,100%{background:transparent;color:#F7F7FF}}
+@keyframes st{0%{opacity:0;transform:translateY(8px)}4%,30%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-8px)}}
+@keyframes blink{50%{opacity:0}}
+@media (max-width:720px){.nav{display:none!important}.sec{padding-top:72px!important;padding-bottom:72px!important}.pipe{flex-direction:column;align-items:stretch!important}.pipe>div{min-width:0!important}.pipe .conn{flex:none!important;min-width:0!important;height:24px;width:2px;margin-left:26px}.pipe .conn .flow{height:24px;width:2px;background:repeating-linear-gradient(180deg,#F56A49 0 6px,transparent 6px 10px);background-size:2px 20px;animation:flowv .8s linear infinite}.pipe .conn .pkt{display:none}.hero-vis{min-height:440px!important}}
+@keyframes flowv{to{background-position:0 20px}}
+@media (prefers-reduced-motion:reduce){.pf *,.pf *::before,.pf *::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.js .bar{transform:none}html{scroll-behavior:auto}}

@@ -1,22 +1,7 @@
-# Precious Ngwube — Portfolio
+# Precious Ngwube, DevRel portfolio
 
-A dependency-free portfolio built with semantic HTML, modern CSS, and vanilla JavaScript.
+One-page portfolio for Precious Ngwube, Developer Relations Engineer (Agentic Engineering, MCP, Developer Education).
 
-## Run locally
+It is a static site with no build step: `index.html`, `assets/css/site.css` and `assets/js/site.js`. Pushing to `main` deploys it on Vercel.
 
-```bash
-python3 -m http.server 4173
-```
-
-Then open `http://localhost:4173`.
-
-## Content still needed
-
-- Résumé PDF
-- GitHub profile URL
-- YouTube channel URL
-- Prompt Africa Substack URL
-- Prompt Africa YouTube channel URL
-- Optional portrait and project screenshots
-
-The Prompt Africa links can be connected once those URLs are supplied.
+To preview locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
